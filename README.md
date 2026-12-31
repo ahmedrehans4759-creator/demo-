@@ -3,8 +3,9 @@
 Six original, browser-based engineering demos inspired by open-source ideas and developer ecosystems from Google, Microsoft and NVIDIA. This is an independent educational portfolio, not an official product or an endorsement by those companies.
 
 ## Live demo
-After GitHub Pages is enabled and the deployment workflow succeeds, the site will be available at:
-https://ahmedrehans4759-creator.github.io/demo-/
+**Published portfolio:** https://ahmedrehans4759-creator.github.io/demo-/
+
+The six interactive demos are available from the live site. The Python/FastAPI implementations are provided as source code in `projects/` and run locally; GitHub Pages does not host those APIs.
 
 ## Projects
 
@@ -23,11 +24,8 @@ https://ahmedrehans4759-creator.github.io/demo-/
 ## Run locally
 Open `index.html` in a modern browser. All six demos work client-side.
 
-## Deploy with GitHub Pages
-1. Open **Settings → Pages** in this repository.
-2. Under **Build and deployment**, choose **GitHub Actions** as the source.
-3. The included workflow deploys the static site on pushes to `main`.
-4. Check the **Actions** tab for the Pages deployment result.
+## GitHub Pages deployment
+This repository is published using **Deploy from a branch** with `main` and `/(root)` selected in **Settings → Pages**. GitHub automatically publishes updates pushed to the selected branch.
 
 ## Learning references
 - Google TensorFlow: https://opensource.google/projects/tensorflow
