@@ -41,3 +41,21 @@ These are portfolio prototypes intended for learning and demonstration. They do 
 
 ## License
 MIT
+
+## Advanced backend implementations
+
+The `projects/` directory contains six independent FastAPI services:
+- `01-federated-learning`: weighted update aggregation
+- `02-knowledge-search`: keyword-ranked retrieval
+- `03-vision-studio`: Pillow image transformations
+- `04-ml-experiment-tracker`: SQLite experiment persistence
+- `05-matrix-compute`: NumPy CPU matrix multiplication
+- `06-cloud-cost-optimizer`: configurable cost estimation
+
+Install shared dependencies with `pip install -r backend/requirements.txt`. Run an API from the repository root, for example:
+```bash
+uvicorn app:app --app-dir projects/01-federated-learning --reload
+```
+Then open `http://127.0.0.1:8000/docs`. Change the app directory to run another service.
+
+Run the smoke tests with `pytest backend/test_smoke.py`. Each service is an educational prototype; the backend APIs are source-code deliverables and are not hosted by GitHub Pages. See each project README for endpoint examples, limitations and safety boundaries.
